@@ -1,0 +1,2724 @@
+{
+  "base_full__finch": {
+    "n": 438,
+    "ex": 0.4977168949771689,
+    "ex_ci95": [
+      0.4497716894977169,
+      0.54337899543379
+    ],
+    "em": 0.2899543378995434,
+    "valid": 0.7328767123287672,
+    "latency_mean_s": 0.49604337899543377,
+    "latency_p50_s": 0.4195,
+    "latency_p90_s": 0.8033,
+    "llm_calls_mean": 0.997716894977169,
+    "prompt_tokens_mean": 903.4657534246576,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5841584158415841
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.4662576687116564
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3287671232876712
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8658536585365854
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.203125
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5125
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.25471698113207547
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5277777777777778
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.23529411764705882
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.664179104477612
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.997716894977169,
+    "table_precision": 0.27730652148460366,
+    "table_perfect_recall": 0.997716894977169,
+    "system": "base_full",
+    "split": "finch",
+    "desc": "Qwen2.5-Coder-1.5B, full schema, zero-shot",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": false,
+      "correction.enabled": false,
+      "retrieval.method": "full"
+    },
+    "server_peak_rss_mb": 1703.8,
+    "machine": "Darwin arm64 arm"
+  },
+  "ours_base__finch": {
+    "n": 438,
+    "ex": 0.5342465753424658,
+    "ex_ci95": [
+      0.4885844748858447,
+      0.5799086757990868
+    ],
+    "em": 0.2853881278538813,
+    "valid": 0.7990867579908676,
+    "latency_mean_s": 1.0837328767123289,
+    "latency_p50_s": 0.729,
+    "latency_p90_s": 2.4829000000000003,
+    "llm_calls_mean": 1.552511415525114,
+    "prompt_tokens_mean": 875.9634703196347,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5891089108910891
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5337423312883436
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3835616438356164
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8780487804878049
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.203125
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.6
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.2641509433962264
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5972222222222222
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2411764705882353
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7201492537313433
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9497716894977168,
+    "table_precision": 0.5671613394216134,
+    "table_perfect_recall": 0.8767123287671232,
+    "system": "ours_base",
+    "split": "finch",
+    "desc": "FinDAR-SQL pipeline with the UNTUNED 1.5B model",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2308.7,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours__finch": {
+    "n": 438,
+    "ex": 0.5593607305936074,
+    "ex_ci95": [
+      0.5136986301369864,
+      0.6050228310502284
+    ],
+    "em": 0.2625570776255708,
+    "valid": 0.8264840182648402,
+    "latency_mean_s": 0.9190319634703195,
+    "latency_p50_s": 0.62,
+    "latency_p90_s": 2.0604000000000005,
+    "llm_calls_mean": 1.5410958904109588,
+    "prompt_tokens_mean": 858.0616438356165,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6237623762376238
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5337423312883436
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.4383561643835616
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8780487804878049
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.1875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.625
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.37735849056603776
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.75
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5833333333333334
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.3058823529411765
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7201492537313433
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.952054794520548,
+    "table_precision": 0.5694444444444444,
+    "table_perfect_recall": 0.8789954337899544,
+    "system": "ft_ours",
+    "split": "finch",
+    "desc": "FinDAR-SQL (full system): retrieval-aware fine-tuned 1.5B",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2539.2,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_full__finch": {
+    "n": 438,
+    "ex": 0.4885844748858447,
+    "ex_ci95": [
+      0.4406392694063927,
+      0.5342465753424658
+    ],
+    "em": 0.2557077625570776,
+    "valid": 0.723744292237443,
+    "latency_mean_s": 0.5100342465753425,
+    "latency_p50_s": 0.481,
+    "latency_p90_s": 0.865,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 904.6118721461187,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5396039603960396
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.49693251533742333
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3287671232876712
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8658536585365854
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.171875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5375
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.18867924528301888
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5555555555555556
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.18235294117647058
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6828358208955224
+      }
+    },
+    "by_tag": {},
+    "table_recall": 1.0,
+    "table_precision": 0.27821976349373606,
+    "table_perfect_recall": 1.0,
+    "system": "ft_full",
+    "split": "finch",
+    "desc": "fine-tuned 1.5B, full schema, no modules",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": false,
+      "correction.enabled": false,
+      "retrieval.method": "full"
+    },
+    "server_peak_rss_mb": 2338.8,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours__finch": {
+    "n": 438,
+    "ex": 0.5273972602739726,
+    "ex_ci95": [
+      0.4840182648401826,
+      0.5730593607305936
+    ],
+    "em": 0.2945205479452055,
+    "valid": 0.815068493150685,
+    "latency_mean_s": 0.9824452054794521,
+    "latency_p50_s": 0.6245,
+    "latency_p90_s": 2.1538000000000004,
+    "llm_calls_mean": 1.5410958904109588,
+    "prompt_tokens_mean": 871.1917808219179,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.599009900990099
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.50920245398773
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3698630136986301
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7804878048780488
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.171875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5625
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.37735849056603776
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5694444444444444
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.3
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6716417910447762
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9526255707762558,
+    "table_precision": 0.5699010654490106,
+    "table_perfect_recall": 0.8812785388127854,
+    "system": "finch_ours",
+    "split": "finch",
+    "desc": "FinDAR-SQL (full system): retrieval-aware fine-tuned on FINCH train DBs",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2561.5,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_full__finch": {
+    "n": 438,
+    "ex": 0.4429223744292237,
+    "ex_ci95": [
+      0.3972602739726027,
+      0.4885844748858447
+    ],
+    "em": 0.2511415525114155,
+    "valid": 0.682648401826484,
+    "latency_mean_s": 0.6070821917808219,
+    "latency_p50_s": 0.602,
+    "latency_p90_s": 0.9891000000000001,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 904.6118721461187,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.4900990099009901
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.4539877300613497
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.2876712328767123
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7560975609756098
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.171875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.4125
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.22641509433962265
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.4722222222222222
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.20588235294117646
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.5932835820895522
+      }
+    },
+    "by_tag": {},
+    "table_recall": 1.0,
+    "table_precision": 0.27821976349373606,
+    "table_perfect_recall": 1.0,
+    "system": "finch_full",
+    "split": "finch",
+    "desc": "FINCH-tuned 1.5B, full schema, no modules",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": false,
+      "correction.enabled": false,
+      "retrieval.method": "full"
+    },
+    "server_peak_rss_mb": 2585.1,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_full__finch": {
+    "n": 438,
+    "ex": 0.4817351598173516,
+    "ex_ci95": [
+      0.4383561643835616,
+      0.5296803652968036
+    ],
+    "em": 0.2579908675799087,
+    "valid": 0.7808219178082192,
+    "latency_mean_s": 1.3057876712328766,
+    "latency_p50_s": 0.806,
+    "latency_p90_s": 2.9646000000000003,
+    "llm_calls_mean": 1.6187214611872147,
+    "prompt_tokens_mean": 1661.3264840182649,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5445544554455446
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.4723926380368098
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3287671232876712
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7926829268292683
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.125
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.4375
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.33962264150943394
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5138888888888888
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.25882352941176473
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6231343283582089
+      }
+    },
+    "by_tag": {},
+    "table_recall": 1.0,
+    "table_precision": 0.27821976349373606,
+    "table_perfect_recall": 1.0,
+    "system": "finch_ours_full",
+    "split": "finch",
+    "desc": "FINCH-tuned + modules, w/o retrieval",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "full"
+    },
+    "server_peak_rss_mb": 2090.9,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_nomem__finch": {
+    "n": 438,
+    "ex": 0.4954337899543379,
+    "ex_ci95": [
+      0.4497716894977169,
+      0.54337899543379
+    ],
+    "em": 0.2945205479452055,
+    "valid": 0.8013698630136986,
+    "latency_mean_s": 1.1536917808219178,
+    "latency_p50_s": 0.7865,
+    "latency_p90_s": 2.6047000000000007,
+    "llm_calls_mean": 1.5616438356164384,
+    "prompt_tokens_mean": 864.6050228310502,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5742574257425742
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.49079754601226994
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.2876712328767123
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7560975609756098
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.203125
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5375
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.2641509433962264
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5694444444444444
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2411764705882353
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6567164179104478
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9445585996955861,
+    "table_precision": 0.5143455098934552,
+    "table_perfect_recall": 0.8561643835616438,
+    "system": "finch_ours_nomem",
+    "split": "finch",
+    "desc": "FINCH-tuned, w/o memory",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2678.4,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_novals__finch": {
+    "n": 438,
+    "ex": 0.5228310502283106,
+    "ex_ci95": [
+      0.4794520547945205,
+      0.5707762557077626
+    ],
+    "em": 0.2831050228310502,
+    "valid": 0.821917808219178,
+    "latency_mean_s": 1.2307214611872146,
+    "latency_p50_s": 0.824,
+    "latency_p90_s": 2.8421000000000003,
+    "llm_calls_mean": 1.5456621004566211,
+    "prompt_tokens_mean": 879.6392694063927,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5792079207920792
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5337423312883436
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3424657534246575
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7804878048780488
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.171875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5625
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3490566037735849
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5833333333333334
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2823529411764706
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6753731343283582
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9541476407914764,
+    "table_precision": 0.5654109589041096,
+    "table_perfect_recall": 0.8858447488584474,
+    "system": "finch_ours_novals",
+    "split": "finch",
+    "desc": "FINCH-tuned, w/o value alignment",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": false,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2749.8,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_nocorr__finch": {
+    "n": 438,
+    "ex": 0.5114155251141552,
+    "ex_ci95": [
+      0.4680365296803653,
+      0.5570776255707762
+    ],
+    "em": 0.2876712328767123,
+    "valid": 0.7579908675799086,
+    "latency_mean_s": 0.7583949771689498,
+    "latency_p50_s": 0.7144999999999999,
+    "latency_p90_s": 1.3002,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 522.5753424657535,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5792079207920792
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5030674846625767
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3424657534246575
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7682926829268293
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.171875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5375
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3490566037735849
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5555555555555556
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2823529411764706
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6567164179104478
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9526255707762558,
+    "table_precision": 0.5699010654490106,
+    "table_perfect_recall": 0.8812785388127854,
+    "system": "finch_ours_nocorr",
+    "split": "finch",
+    "desc": "FINCH-tuned, w/o self-correction",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": false,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2947.8,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_auto__finch": {
+    "n": 438,
+    "ex": 0.4954337899543379,
+    "ex_ci95": [
+      0.4452054794520548,
+      0.54337899543379
+    ],
+    "em": 0.23059360730593606,
+    "valid": 0.7374429223744292,
+    "latency_mean_s": 1.1025890410958903,
+    "latency_p50_s": 0.672,
+    "latency_p90_s": 2.5081,
+    "llm_calls_mean": 1.5273972602739727,
+    "prompt_tokens_mean": 840.4977168949772,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5544554455445545
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.4785276073619632
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3698630136986301
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8048780487804879
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.1875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.330188679245283
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5555555555555556
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.7333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.27647058823529413
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6343283582089553
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.8679604261796043,
+    "table_precision": 0.5195966514459665,
+    "table_perfect_recall": 0.7922374429223744,
+    "system": "ft_ours_auto",
+    "split": "finch",
+    "desc": "full system + M0 database routing (database not given)",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2634.4,
+    "machine": "Darwin arm64 arm"
+  },
+  "ours_base_auto__finch": {
+    "n": 438,
+    "ex": 0.4680365296803653,
+    "ex_ci95": [
+      0.4223744292237443,
+      0.5159817351598174
+    ],
+    "em": 0.2465753424657534,
+    "valid": 0.7054794520547946,
+    "latency_mean_s": 1.4655022831050228,
+    "latency_p50_s": 0.8185,
+    "latency_p90_s": 3.5637,
+    "llm_calls_mean": 1.538812785388128,
+    "prompt_tokens_mean": 862.4771689497717,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5247524752475248
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.4601226993865031
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3287671232876712
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7804878048780488
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.1875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.4625
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.2358490566037736
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5694444444444444
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.21764705882352942
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6268656716417911
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.8573059360730594,
+    "table_precision": 0.5116057838660578,
+    "table_perfect_recall": 0.7808219178082192,
+    "system": "ours_base_auto",
+    "split": "finch",
+    "desc": "pipeline with untuned 1.5B + M0 database routing",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2252.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_auto__finch": {
+    "n": 438,
+    "ex": 0.4703196347031963,
+    "ex_ci95": [
+      0.4246575342465753,
+      0.5182648401826484
+    ],
+    "em": 0.2671232876712329,
+    "valid": 0.7168949771689498,
+    "latency_mean_s": 1.6476210045662099,
+    "latency_p50_s": 0.8714999999999999,
+    "latency_p90_s": 3.597200000000001,
+    "llm_calls_mean": 1.5707762557077625,
+    "prompt_tokens_mean": 885.4223744292237,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5544554455445545
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.43558282208588955
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3150684931506849
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7073170731707317
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.171875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.4375
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3490566037735849
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5416666666666666
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2823529411764706
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.5895522388059702
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.8651065449010655,
+    "table_precision": 0.5172374429223743,
+    "table_perfect_recall": 0.7876712328767124,
+    "system": "finch_ours_auto",
+    "split": "finch",
+    "desc": "FINCH-tuned full system + M0 database routing",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2493.5,
+    "machine": "Darwin arm64 arm"
+  },
+  "base_bm25__finch": {
+    "n": 438,
+    "ex": 0.4817351598173516,
+    "ex_ci95": [
+      0.4383561643835616,
+      0.5273972602739726
+    ],
+    "em": 0.273972602739726,
+    "valid": 0.7100456621004566,
+    "latency_mean_s": 0.9377671232876712,
+    "latency_p50_s": 0.78,
+    "latency_p90_s": 1.6064000000000003,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 605.1506849315068,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5544554455445545
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.4662576687116564
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3150684931506849
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8658536585365854
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.25
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5125
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.16037735849056603
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5555555555555556
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.19411764705882353
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.664179104477612
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9169710806697108,
+    "table_precision": 0.41343226788432264,
+    "table_perfect_recall": 0.8127853881278538,
+    "system": "base_bm25",
+    "split": "finch",
+    "desc": "1.5B + BM25 top-k tables",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": false,
+      "correction.enabled": false,
+      "retrieval.method": "bm25"
+    },
+    "server_peak_rss_mb": 2502.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "base_dense__finch": {
+    "n": 438,
+    "ex": 0.5091324200913242,
+    "ex_ci95": [
+      0.4634703196347032,
+      0.5570776255707762
+    ],
+    "em": 0.2945205479452055,
+    "valid": 0.7214611872146118,
+    "latency_mean_s": 0.7054383561643837,
+    "latency_p50_s": 0.628,
+    "latency_p90_s": 1.1575000000000002,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 526.8219178082192,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6039603960396039
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.4723926380368098
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3287671232876712
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8902439024390244
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.28125
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.575
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.18867924528301888
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5555555555555556
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2235294117647059
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6902985074626866
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.945509893455099,
+    "table_precision": 0.4322678843226788,
+    "table_perfect_recall": 0.8584474885844748,
+    "system": "base_dense",
+    "split": "finch",
+    "desc": "1.5B + dense (bge-small) top-k tables",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": false,
+      "correction.enabled": false,
+      "retrieval.method": "dense"
+    },
+    "server_peak_rss_mb": 2914.4,
+    "machine": "Darwin arm64 arm"
+  },
+  "l02_clustering__finch": {
+    "n": 438,
+    "ex": 0.502283105022831,
+    "ex_ci95": [
+      0.45662100456621,
+      0.5502283105022832
+    ],
+    "em": 0.2990867579908676,
+    "valid": 0.7785388127853882,
+    "latency_mean_s": 0.9867625570776257,
+    "latency_p50_s": 0.589,
+    "latency_p90_s": 2.1782,
+    "llm_calls_mean": 1.6324200913242009,
+    "prompt_tokens_mean": 480.4063926940639,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.599009900990099
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.48466257668711654
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.273972602739726
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8658536585365854
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.296875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5375
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.12264150943396226
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6111111111111112
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.18823529411764706
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7014925373134329
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.7594748858447488,
+    "table_precision": 0.8472222222222223,
+    "table_perfect_recall": 0.5776255707762558,
+    "system": "l02_clustering",
+    "split": "finch",
+    "desc": "Re-impl. Bozdemir&Bilgin [L02]: dynamic-k hierarchical clustering + sample values + error repair",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": false,
+      "correction.enabled": true,
+      "retrieval.method": "clustering"
+    },
+    "server_peak_rss_mb": 3123.8,
+    "machine": "Darwin arm64 arm"
+  },
+  "l01_threshold__finch": {
+    "n": 438,
+    "ex": 0.4726027397260274,
+    "ex_ci95": [
+      0.4269406392694064,
+      0.5205479452054794
+    ],
+    "em": 0.2990867579908676,
+    "valid": 0.6666666666666666,
+    "latency_mean_s": 0.5756278538812786,
+    "latency_p50_s": 0.491,
+    "latency_p90_s": 0.9906,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 380.82191780821915,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5643564356435643
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.44785276073619634
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.273972602739726
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8780487804878049
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.1875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.6
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.1320754716981132
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.15294117647058825
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6753731343283582
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.8383561643835616,
+    "table_precision": 0.6769569471624265,
+    "table_perfect_recall": 0.7214611872146118,
+    "system": "l01_threshold",
+    "split": "finch",
+    "desc": "Re-impl. MRS-Agent-style [L01] independent per-table filtering (embedding proxy), single view",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": false,
+      "correction.enabled": false,
+      "retrieval.method": "threshold"
+    },
+    "server_peak_rss_mb": 3124.1,
+    "machine": "Darwin arm64 arm"
+  },
+  "l13_values_revise__finch": {
+    "n": 438,
+    "ex": 0.5502283105022832,
+    "ex_ci95": [
+      0.5045662100456622,
+      0.5981735159817352
+    ],
+    "em": 0.2899543378995434,
+    "valid": 0.8013698630136986,
+    "latency_mean_s": 1.0528858447488585,
+    "latency_p50_s": 0.697,
+    "latency_p90_s": 2.3179000000000003,
+    "llm_calls_mean": 1.5296803652968036,
+    "prompt_tokens_mean": 881.3310502283105,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6138613861386139
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5521472392638037
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3698630136986301
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8902439024390244
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.3125
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.6125
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.2169811320754717
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6388888888888888
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9333333333333333
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2529411764705882
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7388059701492538
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.945509893455099,
+    "table_precision": 0.4322678843226788,
+    "table_perfect_recall": 0.8584474885844748,
+    "system": "l13_values_revise",
+    "split": "finch",
+    "desc": "Re-impl. TCSR-SQL-style [L13]: value self-retrieval + generate-execute-revise",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "dense"
+    },
+    "server_peak_rss_mb": 2921.6,
+    "machine": "Darwin arm64 arm"
+  },
+  "l14_selfcons__finch": {
+    "n": 438,
+    "ex": 0.5570776255707762,
+    "ex_ci95": [
+      0.5114155251141552,
+      0.6004566210045662
+    ],
+    "em": 0.2968036529680365,
+    "valid": 0.8744292237442922,
+    "latency_mean_s": 2.7217123287671234,
+    "latency_p50_s": 2.3685,
+    "latency_p90_s": 5.028700000000001,
+    "llm_calls_mean": 4.988584474885845,
+    "prompt_tokens_mean": 2599.8744292237443,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6386138613861386
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5214723926380368
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.410958904109589
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.926829268292683
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.25
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.6125
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3113207547169811
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5833333333333334
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.28823529411764703
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7276119402985075
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9486301369863014,
+    "table_precision": 0.5687975646879757,
+    "table_perfect_recall": 0.8789954337899544,
+    "system": "l14_selfcons",
+    "split": "finch",
+    "desc": "GradeSQL [L14] baseline family: execution-consistency majority vote (N=5) on our context",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": false,
+      "retrieval.method": "hybrid",
+      "selection.enabled": true,
+      "selection.n": 5
+    },
+    "server_peak_rss_mb": 3008.5,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_full__finch": {
+    "n": 438,
+    "ex": 0.5365296803652968,
+    "ex_ci95": [
+      0.4885844748858447,
+      0.5844748858447488
+    ],
+    "em": 0.2557077625570776,
+    "valid": 0.8310502283105022,
+    "latency_mean_s": 0.947892694063927,
+    "latency_p50_s": 0.6094999999999999,
+    "latency_p90_s": 2.0473000000000003,
+    "llm_calls_mean": 1.5616438356164384,
+    "prompt_tokens_mean": 1583.1712328767123,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5693069306930693
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5644171779141104
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3835616438356164
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8658536585365854
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.21875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5875
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.24528301886792453
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6666666666666666
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.9
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.23529411764705882
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7276119402985075
+      }
+    },
+    "by_tag": {},
+    "table_recall": 1.0,
+    "table_precision": 0.27821976349373606,
+    "table_perfect_recall": 1.0,
+    "system": "ft_ours_full",
+    "split": "finch",
+    "desc": "fine-tuned + modules, w/o retrieval",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "full"
+    },
+    "server_peak_rss_mb": 1695.8,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_nomem__finch": {
+    "n": 438,
+    "ex": 0.545662100456621,
+    "ex_ci95": [
+      0.4954337899543379,
+      0.591324200913242
+    ],
+    "em": 0.2648401826484018,
+    "valid": 0.8333333333333334,
+    "latency_mean_s": 0.9701118721461187,
+    "latency_p50_s": 0.5974999999999999,
+    "latency_p90_s": 2.0079000000000002,
+    "llm_calls_mean": 1.5228310502283104,
+    "prompt_tokens_mean": 825.1826484018264,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6138613861386139
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5276073619631901
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3972602739726027
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8902439024390244
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.234375
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.625
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.29245283018867924
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.75
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5694444444444444
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.27058823529411763
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7201492537313433
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9424657534246575,
+    "table_precision": 0.5140791476407915,
+    "table_perfect_recall": 0.8538812785388128,
+    "system": "ft_ours_nomem",
+    "split": "finch",
+    "desc": "fine-tuned, w/o memory",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2805.9,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_novals__finch": {
+    "n": 438,
+    "ex": 0.5502283105022832,
+    "ex_ci95": [
+      0.5045662100456622,
+      0.5981735159817352
+    ],
+    "em": 0.2602739726027397,
+    "valid": 0.8447488584474886,
+    "latency_mean_s": 0.9304977168949772,
+    "latency_p50_s": 0.6295,
+    "latency_p90_s": 2.0996,
+    "llm_calls_mean": 1.5205479452054795,
+    "prompt_tokens_mean": 842.8264840182649,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6138613861386139
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5337423312883436
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.410958904109589
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8780487804878049
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.1875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.6125
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.33962264150943394
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.75
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5972222222222222
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2823529411764706
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7201492537313433
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9524353120243532,
+    "table_precision": 0.5658295281582953,
+    "table_perfect_recall": 0.8858447488584474,
+    "system": "ft_ours_novals",
+    "split": "finch",
+    "desc": "fine-tuned, w/o value alignment",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": false,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2981.9,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_nocorr__finch": {
+    "n": 438,
+    "ex": 0.5228310502283106,
+    "ex_ci95": [
+      0.4771689497716895,
+      0.5684931506849316
+    ],
+    "em": 0.2602739726027397,
+    "valid": 0.7511415525114156,
+    "latency_mean_s": 0.5678310502283105,
+    "latency_p50_s": 0.5275000000000001,
+    "latency_p90_s": 0.9512999999999999,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 520.5410958904109,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6039603960396039
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.4785276073619632
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3972602739726027
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8292682926829268
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.171875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5625
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3490566037735849
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.75
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5416666666666666
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2823529411764706
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6753731343283582
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9509132420091324,
+    "table_precision": 0.5703196347031964,
+    "table_perfect_recall": 0.8812785388127854,
+    "system": "ft_ours_nocorr",
+    "split": "finch",
+    "desc": "fine-tuned, w/o self-correction",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": false,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2904.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "base3b_full__finch": {
+    "n": 438,
+    "ex": 0.5593607305936074,
+    "ex_ci95": [
+      0.5114155251141552,
+      0.6073059360730594
+    ],
+    "em": 0.23059360730593606,
+    "valid": 0.821917808219178,
+    "latency_mean_s": 1.1218447488584475,
+    "latency_p50_s": 1.0185,
+    "latency_p90_s": 1.8914000000000002,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 904.6118721461187,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5891089108910891
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5828220858895705
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.4246575342465753
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8902439024390244
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.25
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.6375
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3018867924528302
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6388888888888888
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2823529411764706
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7350746268656716
+      }
+    },
+    "by_tag": {},
+    "table_recall": 1.0,
+    "table_precision": 0.27821976349373606,
+    "table_perfect_recall": 1.0,
+    "system": "base3b_full",
+    "split": "finch",
+    "desc": "Qwen2.5-Coder-3B, full schema, zero-shot",
+    "model": "models/base/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": false,
+      "correction.enabled": false,
+      "retrieval.method": "full"
+    },
+    "server_peak_rss_mb": 2896.2,
+    "machine": "Darwin arm64 arm"
+  },
+  "base3b_ours__finch": {
+    "n": 438,
+    "ex": 0.6027397260273972,
+    "ex_ci95": [
+      0.5593607305936074,
+      0.6506849315068494
+    ],
+    "em": 0.2237442922374429,
+    "valid": 0.9178082191780822,
+    "latency_mean_s": 1.7963995433789952,
+    "latency_p50_s": 1.2755,
+    "latency_p90_s": 3.9932,
+    "llm_calls_mean": 1.317351598173516,
+    "prompt_tokens_mean": 712.9931506849315,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6485148514851485
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.6134969325153374
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.4520547945205479
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.9024390243902439
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.21875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.6625
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.4339622641509434
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6805555555555556
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.35294117647058826
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7611940298507462
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9486301369863014,
+    "table_precision": 0.5680365296803653,
+    "table_perfect_recall": 0.8789954337899544,
+    "system": "base3b_ours",
+    "split": "finch",
+    "desc": "FinDAR-SQL pipeline with the untuned 3B model",
+    "model": "models/base/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 4097.8,
+    "machine": "Darwin arm64 arm"
+  },
+  "base3b_automem__finch": {
+    "n": 438,
+    "ex": 0.5821917808219178,
+    "ex_ci95": [
+      0.5365296803652968,
+      0.6278538812785388
+    ],
+    "em": 0.21689497716894976,
+    "valid": 0.9200913242009132,
+    "latency_mean_s": 1.9408059360730594,
+    "latency_p50_s": 1.327,
+    "latency_p90_s": 4.126100000000001,
+    "llm_calls_mean": 1.3105022831050228,
+    "prompt_tokens_mean": 757.3401826484019,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6336633663366337
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.6012269938650306
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3972602739726027
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.9146341463414634
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.21875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.675
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3584905660377358
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6388888888888888
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.3058823529411765
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7574626865671642
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9385844748858448,
+    "table_precision": 0.5340563165905632,
+    "table_perfect_recall": 0.8493150684931506,
+    "system": "base3b_automem",
+    "split": "finch",
+    "desc": "3B pipeline, memory built automatically (G-e)",
+    "model": "models/base/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid",
+      "memory.source": "auto"
+    },
+    "server_peak_rss_mb": 3316.5,
+    "machine": "Darwin arm64 arm"
+  },
+  "base3b_nomem__finch": {
+    "n": 438,
+    "ex": 0.591324200913242,
+    "ex_ci95": [
+      0.545662100456621,
+      0.636986301369863
+    ],
+    "em": 0.2237442922374429,
+    "valid": 0.8858447488584474,
+    "latency_mean_s": 2.152796803652968,
+    "latency_p50_s": 1.345,
+    "latency_p90_s": 4.4675,
+    "llm_calls_mean": 1.3401826484018264,
+    "prompt_tokens_mean": 719.7648401826484,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6386138613861386
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.6134969325153374
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.410958904109589
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.9024390243902439
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.296875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.675
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.330188679245283
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6805555555555556
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.3176470588235294
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7649253731343284
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9453196347031964,
+    "table_precision": 0.5148021308980213,
+    "table_perfect_recall": 0.8584474885844748,
+    "system": "base3b_nomem",
+    "split": "finch",
+    "desc": "3B pipeline, w/o memory",
+    "model": "models/base/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": false,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 3557.3,
+    "machine": "Darwin arm64 arm"
+  },
+  "base3b_automem_forced__finch": {
+    "n": 438,
+    "ex": 0.5821917808219178,
+    "ex_ci95": [
+      0.5365296803652968,
+      0.6278538812785388
+    ],
+    "em": 0.21689497716894976,
+    "valid": 0.9223744292237442,
+    "latency_mean_s": 1.8570776255707764,
+    "latency_p50_s": 1.2565,
+    "latency_p90_s": 4.1689,
+    "llm_calls_mean": 1.3059360730593608,
+    "prompt_tokens_mean": 762.1689497716895,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.6287128712871287
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.6073619631901841
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3972602739726027
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.9146341463414634
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.21875
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.675
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3490566037735849
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6527777777777778
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8666666666666667
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.3
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7611940298507462
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9399162861491629,
+    "table_precision": 0.5339041095890411,
+    "table_perfect_recall": 0.8493150684931506,
+    "system": "base3b_automem_forced",
+    "split": "finch",
+    "desc": "3B, automatic memory treated like hand-written (tables forced in; first design)",
+    "model": "models/base/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid",
+      "memory.source": "auto",
+      "retrieval.auto_memory_force": true,
+      "retrieval.auto_memory_weight": 1.0
+    },
+    "server_peak_rss_mb": 3809.6,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_automem__finch": {
+    "n": 438,
+    "ex": 0.5365296803652968,
+    "ex_ci95": [
+      0.4908675799086758,
+      0.5821917808219178
+    ],
+    "em": 0.2602739726027397,
+    "valid": 0.8310502283105022,
+    "latency_mean_s": 1.019497716894977,
+    "latency_p50_s": 0.661,
+    "latency_p90_s": 2.1376,
+    "llm_calls_mean": 1.5502283105022832,
+    "prompt_tokens_mean": 921.4885844748859,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.594059405940594
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.5153374233128835
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.4246575342465753
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.8658536585365854
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.203125
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.5875
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3018867924528302
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.75
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.6111111111111112
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.8333333333333334
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.2647058823529412
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.7089552238805971
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9385844748858448,
+    "table_precision": 0.5340563165905632,
+    "table_perfect_recall": 0.8493150684931506,
+    "system": "ft_automem",
+    "split": "finch",
+    "desc": "fine-tuned 1.5B pipeline, automatic memory (G-e)",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid",
+      "memory.source": "auto"
+    },
+    "server_peak_rss_mb": 2845.1,
+    "machine": "Darwin arm64 arm"
+  },
+  "base3b_xc_auto__finch_tune": {
+    "n": 151,
+    "ex": 0.26490066225165565,
+    "ex_ci95": [
+      0.1986754966887417,
+      0.33774834437086093
+    ],
+    "em": 0.09933774834437085,
+    "valid": 0.5231788079470199,
+    "latency_mean_s": 4.074841059602649,
+    "latency_p50_s": 3.148,
+    "latency_p90_s": 7.719,
+    "llm_calls_mean": 1.5827814569536425,
+    "prompt_tokens_mean": 821.7880794701987,
+    "by_difficulty": {
+      "easy": {
+        "n": 50,
+        "ex": 0.26
+      },
+      "hard": {
+        "n": 87,
+        "ex": 0.28735632183908044
+      },
+      "medium": {
+        "n": 14,
+        "ex": 0.14285714285714285
+      }
+    },
+    "by_domain": {
+      "apartment_rentals": {
+        "n": 8,
+        "ex": 0.75
+      },
+      "book_sql": {
+        "n": 12,
+        "ex": 0.08333333333333333
+      },
+      "ccks_fund": {
+        "n": 12,
+        "ex": 0.0
+      },
+      "ccks_macro": {
+        "n": 12,
+        "ex": 0.0
+      },
+      "ccks_stock": {
+        "n": 12,
+        "ex": 0.08333333333333333
+      },
+      "coffee_shop": {
+        "n": 1,
+        "ex": 1.0
+      },
+      "customer_deliveries": {
+        "n": 1,
+        "ex": 0.0
+      },
+      "customers_and_invoices": {
+        "n": 8,
+        "ex": 0.75
+      },
+      "customers_campaigns_ecommerce": {
+        "n": 1,
+        "ex": 0.0
+      },
+      "customers_card_transactions": {
+        "n": 8,
+        "ex": 0.25
+      },
+      "department_store": {
+        "n": 8,
+        "ex": 0.375
+      },
+      "insurance_and_eclaims": {
+        "n": 4,
+        "ex": 0.0
+      },
+      "insurance_fnol": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "insurance_policies": {
+        "n": 4,
+        "ex": 0.75
+      },
+      "loan_1": {
+        "n": 7,
+        "ex": 0.42857142857142855
+      },
+      "regional_sales": {
+        "n": 12,
+        "ex": 0.0
+      },
+      "restaurant_1": {
+        "n": 2,
+        "ex": 1.0
+      },
+      "retail_world": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "sales": {
+        "n": 10,
+        "ex": 0.2
+      },
+      "school_finance": {
+        "n": 2,
+        "ex": 0.5
+      },
+      "shop_membership": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "small_bank_1": {
+        "n": 5,
+        "ex": 0.2
+      },
+      "tracking_orders": {
+        "n": 6,
+        "ex": 0.16666666666666666
+      },
+      "tracking_share_transactions": {
+        "n": 4,
+        "ex": 0.75
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 26,
+        "ex": 0.11538461538461539
+      },
+      "book_sql": {
+        "n": 12,
+        "ex": 0.08333333333333333
+      },
+      "bull": {
+        "n": 36,
+        "ex": 0.027777777777777776
+      },
+      "spider": {
+        "n": 77,
+        "ex": 0.45454545454545453
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.6368653421633553,
+    "table_precision": 0.3360927152317881,
+    "table_perfect_recall": 0.5827814569536424,
+    "system": "base3b_xc_auto",
+    "split": "finch_tune",
+    "desc": "3B, automatic memory, M0 routing, explanation + confidence (G-e + G-i; the demo setting)",
+    "model": "models/base/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid",
+      "memory.source": "auto",
+      "explain.enabled": true
+    },
+    "server_peak_rss_mb": 3630.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "base3b_xc_auto__finch": {
+    "n": 438,
+    "ex": 0.4840182648401826,
+    "ex_ci95": [
+      0.4360730593607306,
+      0.5296803652968036
+    ],
+    "em": 0.1689497716894977,
+    "valid": 0.8105022831050228,
+    "latency_mean_s": 3.1434885844748863,
+    "latency_p50_s": 2.0725,
+    "latency_p90_s": 6.125800000000001,
+    "llm_calls_mean": 1.3356164383561644,
+    "prompt_tokens_mean": 770.3333333333334,
+    "by_difficulty": {
+      "easy": {
+        "n": 202,
+        "ex": 0.5297029702970297
+      },
+      "hard": {
+        "n": 163,
+        "ex": 0.49693251533742333
+      },
+      "medium": {
+        "n": 73,
+        "ex": 0.3287671232876712
+      }
+    },
+    "by_domain": {
+      "customers_and_orders": {
+        "n": 82,
+        "ex": 0.7682926829268293
+      },
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.203125
+      },
+      "e_commerce": {
+        "n": 80,
+        "ex": 0.4875
+      },
+      "financial": {
+        "n": 106,
+        "ex": 0.3113207547169811
+      },
+      "real_estate_properties": {
+        "n": 4,
+        "ex": 0.5
+      },
+      "real_estate_rentals": {
+        "n": 72,
+        "ex": 0.5694444444444444
+      },
+      "restaurant_bills": {
+        "n": 30,
+        "ex": 0.7
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 170,
+        "ex": 0.27058823529411763
+      },
+      "spider": {
+        "n": 268,
+        "ex": 0.6194029850746269
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.8605022831050227,
+    "table_precision": 0.4878614916286149,
+    "table_perfect_recall": 0.769406392694064,
+    "system": "base3b_xc_auto",
+    "split": "finch",
+    "desc": "3B, automatic memory, M0 routing, explanation + confidence (G-e + G-i; the demo setting)",
+    "model": "models/base/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid",
+      "memory.source": "auto",
+      "explain.enabled": true
+    },
+    "server_peak_rss_mb": 3927.1,
+    "machine": "Darwin arm64 arm"
+  }
+}

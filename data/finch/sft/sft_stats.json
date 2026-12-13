@@ -1,0 +1,41 @@
+{
+  "train": 4684,
+  "dev": 231,
+  "by_db": {
+    "book_sql": 1537,
+    "customers_and_invoices": 72,
+    "tracking_share_transactions": 37,
+    "finbank": 800,
+    "tracking_orders": 54,
+    "regional_sales": 150,
+    "ccks_fund": 590,
+    "department_store": 79,
+    "apartment_rentals": 72,
+    "small_bank_1": 45,
+    "sales": 91,
+    "insurance_and_eclaims": 36,
+    "ccks_stock": 490,
+    "ccks_macro": 249,
+    "shop_membership": 36,
+    "school_finance": 22,
+    "insurance_fnol": 36,
+    "customer_deliveries": 15,
+    "customers_card_transactions": 71,
+    "loan_1": 71,
+    "coffee_shop": 17,
+    "insurance_policies": 43,
+    "retail_world": 37,
+    "restaurant_1": 20,
+    "customers_campaigns_ecommerce": 14
+  },
+  "by_difficulty": {
+    "hard": 1577,
+    "easy": 1205,
+    "medium": 1762,
+    "extra": 140
+  },
+  "tokens_mean": 699.9666951323655,
+  "tokens_max": 2569,
+  "over_2048": 20,
+  "mean_tables": 3.626814688300598
+}

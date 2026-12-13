@@ -1,0 +1,7 @@
+{
+  "top_tables": 1,
+  "value_weight": 0.5,
+  "memory_weight": 0.0,
+  "coverage_weight": 6.0,
+  "ask_ratio": 0.985
+}

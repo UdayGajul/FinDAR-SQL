@@ -1,0 +1,232 @@
+{
+  "per_db": {
+    "financial": {
+      "manual_entries": 12,
+      "auto_entries": 32,
+      "auto_kinds": {
+        "codes": 12,
+        "meaning": 16,
+        "format": 4
+      },
+      "build_s": 0.272
+    },
+    "debit_card_specializing": {
+      "manual_entries": 5,
+      "auto_entries": 12,
+      "auto_kinds": {
+        "codes": 5,
+        "meaning": 5,
+        "format": 2
+      },
+      "build_s": 0.011
+    },
+    "real_estate_properties": {
+      "manual_entries": 0,
+      "auto_entries": 8,
+      "auto_kinds": {
+        "codes": 6,
+        "format": 2
+      },
+      "build_s": 0.008
+    },
+    "customers_and_orders": {
+      "manual_entries": 0,
+      "auto_entries": 6,
+      "auto_kinds": {
+        "codes": 5,
+        "format": 1
+      },
+      "build_s": 0.007
+    },
+    "e_commerce": {
+      "manual_entries": 0,
+      "auto_entries": 18,
+      "auto_kinds": {
+        "codes": 15,
+        "format": 3
+      },
+      "build_s": 0.008
+    },
+    "real_estate_rentals": {
+      "manual_entries": 0,
+      "auto_entries": 32,
+      "auto_kinds": {
+        "codes": 27,
+        "format": 5
+      },
+      "build_s": 0.009
+    },
+    "restaurant_bills": {
+      "manual_entries": 0,
+      "auto_entries": 4,
+      "auto_kinds": {
+        "codes": 4
+      },
+      "build_s": 0.007
+    }
+  },
+  "manual_nonblank_lines": 113,
+  "auto_total_entries": 112,
+  "auto_build_s_total": 0.322,
+  "manual_db_entries_total": 17,
+  "retrieval": {
+    "manual": {
+      "questions_with_db_hit": 0.3584474885844749,
+      "table_recall": 0.9537671232876712,
+      "table_precision": 0.5710426179604262,
+      "all_gold_tables": 0.8858447488584474
+    },
+    "auto": {
+      "questions_with_db_hit": 0.6164383561643836,
+      "table_recall": 0.9385844748858448,
+      "table_precision": 0.5340563165905632,
+      "all_gold_tables": 0.8493150684931506
+    },
+    "auto_forced": {
+      "questions_with_db_hit": 0.6164383561643836,
+      "table_recall": 0.9385844748858448,
+      "table_precision": 0.5332952815829528,
+      "all_gold_tables": 0.8493150684931506
+    },
+    "none": {
+      "questions_with_db_hit": 0.0,
+      "table_recall": 0.9453196347031964,
+      "table_precision": 0.5148021308980213,
+      "all_gold_tables": 0.8584474885844748
+    }
+  },
+  "end_to_end": [
+    {
+      "model": "3B",
+      "n": 438,
+      "manual": 0.6027397260273972,
+      "auto": 0.5821917808219178,
+      "none": 0.591324200913242,
+      "auto_vs_manual": {
+        "b_only": 14,
+        "a_only": 23,
+        "p": 0.18774155899882317
+      },
+      "auto_vs_none": {
+        "b_only": 16,
+        "a_only": 20,
+        "p": 0.617719317029696
+      },
+      "manual_vs_none": {
+        "b_only": 23,
+        "a_only": 18,
+        "p": 0.5327092552361137
+      },
+      "by_db": {
+        "financial": {
+          "manual": 0.4339622641509434,
+          "auto": 0.3584905660377358,
+          "none": 0.330188679245283
+        },
+        "debit_card_specializing": {
+          "manual": 0.21875,
+          "auto": 0.21875,
+          "none": 0.296875
+        },
+        "real_estate_properties": {
+          "manual": 0.5,
+          "auto": 0.5,
+          "none": 0.5
+        },
+        "customers_and_orders": {
+          "manual": 0.9024390243902439,
+          "auto": 0.9146341463414634,
+          "none": 0.9024390243902439
+        },
+        "e_commerce": {
+          "manual": 0.6625,
+          "auto": 0.675,
+          "none": 0.675
+        },
+        "real_estate_rentals": {
+          "manual": 0.6805555555555556,
+          "auto": 0.6388888888888888,
+          "none": 0.6805555555555556
+        },
+        "restaurant_bills": {
+          "manual": 0.8666666666666667,
+          "auto": 0.8666666666666667,
+          "none": 0.8666666666666667
+        }
+      },
+      "auto_forced": 0.5821917808219178,
+      "forced_vs_manual": {
+        "b_only": 15,
+        "a_only": 24,
+        "p": 0.19959086691960692
+      }
+    },
+    {
+      "model": "1.5B synthetic-tuned",
+      "n": 438,
+      "manual": 0.5593607305936074,
+      "auto": 0.5365296803652968,
+      "none": 0.545662100456621,
+      "auto_vs_manual": {
+        "b_only": 14,
+        "a_only": 24,
+        "p": 0.14330665429588407
+      },
+      "auto_vs_none": {
+        "b_only": 15,
+        "a_only": 19,
+        "p": 0.6075913612730801
+      },
+      "manual_vs_none": {
+        "b_only": 21,
+        "a_only": 15,
+        "p": 0.40503224614076316
+      },
+      "by_db": {
+        "financial": {
+          "manual": 0.37735849056603776,
+          "auto": 0.3018867924528302,
+          "none": 0.29245283018867924
+        },
+        "debit_card_specializing": {
+          "manual": 0.1875,
+          "auto": 0.203125,
+          "none": 0.234375
+        },
+        "real_estate_properties": {
+          "manual": 0.75,
+          "auto": 0.75,
+          "none": 0.75
+        },
+        "customers_and_orders": {
+          "manual": 0.8780487804878049,
+          "auto": 0.8658536585365854,
+          "none": 0.8902439024390244
+        },
+        "e_commerce": {
+          "manual": 0.625,
+          "auto": 0.5875,
+          "none": 0.625
+        },
+        "real_estate_rentals": {
+          "manual": 0.5833333333333334,
+          "auto": 0.6111111111111112,
+          "none": 0.5694444444444444
+        },
+        "restaurant_bills": {
+          "manual": 0.8666666666666667,
+          "auto": 0.8333333333333334,
+          "none": 0.8666666666666667
+        }
+      }
+    }
+  ],
+  "staleness": {
+    "first_build": true,
+    "reused_when_unchanged": true,
+    "rebuilt_after_change": true,
+    "new_value_in_memory": true,
+    "rebuild_s": 0.016,
+    "rule_after": "customer.nationality holds values such as 'Australia', 'England', 'India'; compare with the exact stored strings"
+  }
+}

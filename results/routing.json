@@ -1,0 +1,1440 @@
+{
+  "chosen": {
+    "top_tables": 1,
+    "value_weight": 0.5,
+    "memory_weight": 0.0,
+    "coverage_weight": 6.0
+  },
+  "tune_pool": [
+    "apartment_rentals",
+    "book_sql",
+    "ccks_fund",
+    "ccks_macro",
+    "ccks_stock",
+    "coffee_shop",
+    "customer_deliveries",
+    "customers_and_invoices",
+    "customers_campaigns_ecommerce",
+    "customers_card_transactions",
+    "department_store",
+    "insurance_and_eclaims",
+    "insurance_fnol",
+    "insurance_policies",
+    "loan_1",
+    "regional_sales",
+    "restaurant_1",
+    "retail_world",
+    "sales",
+    "school_finance",
+    "shop_membership",
+    "small_bank_1",
+    "tracking_orders",
+    "tracking_share_transactions"
+  ],
+  "grid": [
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.5231788079470199,
+      "top2": 0.6754966887417219
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.6887417218543046
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.543046357615894,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5364238410596026,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5364238410596026,
+      "top2": 0.6887417218543046
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.5231788079470199,
+      "top2": 0.6754966887417219
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.6887417218543046
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.543046357615894,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5364238410596026,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5364238410596026,
+      "top2": 0.6887417218543046
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.4966887417218543,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.4966887417218543,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.46357615894039733,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5165562913907285,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.543046357615894,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.46357615894039733,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5165562913907285,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.543046357615894,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 1,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.543046357615894,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.543046357615894,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.543046357615894,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.543046357615894,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.5231788079470199,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7284768211920529
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7284768211920529
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.5231788079470199,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5629139072847682,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7284768211920529
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7284768211920529
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7483443708609272
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7549668874172185
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.543046357615894,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7284768211920529
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7483443708609272
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7549668874172185
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.543046357615894,
+      "top2": 0.7417218543046358
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5496688741721855,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 2,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5562913907284768,
+      "top2": 0.7284768211920529
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.44370860927152317,
+      "top2": 0.6556291390728477
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.4768211920529801,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.7086092715231788
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.44370860927152317,
+      "top2": 0.6556291390728477
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.4768211920529801,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.7086092715231788
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.45695364238410596,
+      "top2": 0.6622516556291391
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7086092715231788
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5231788079470199,
+      "top2": 0.7086092715231788
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5165562913907285,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.45695364238410596,
+      "top2": 0.6622516556291391
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.7086092715231788
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5231788079470199,
+      "top2": 0.7086092715231788
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5165562913907285,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.47019867549668876,
+      "top2": 0.6688741721854304
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.47019867549668876,
+      "top2": 0.6688741721854304
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7350993377483444
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7218543046357616
+    },
+    {
+      "routing.top_tables": 3,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5298013245033113,
+      "top2": 0.7152317880794702
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.36423841059602646,
+      "top2": 0.609271523178808
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.4105960264900662,
+      "top2": 0.6423841059602649
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.4304635761589404,
+      "top2": 0.6490066225165563
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.4304635761589404,
+      "top2": 0.6490066225165563
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.47019867549668876,
+      "top2": 0.6688741721854304
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.4768211920529801,
+      "top2": 0.6754966887417219
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.36423841059602646,
+      "top2": 0.609271523178808
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.4105960264900662,
+      "top2": 0.6423841059602649
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.4304635761589404,
+      "top2": 0.6490066225165563
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.4304635761589404,
+      "top2": 0.6490066225165563
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.47019867549668876,
+      "top2": 0.6688741721854304
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.4768211920529801,
+      "top2": 0.6754966887417219
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.3708609271523179,
+      "top2": 0.6357615894039735
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.41721854304635764,
+      "top2": 0.6622516556291391
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.4370860927152318,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.4370860927152318,
+      "top2": 0.6754966887417219
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.48344370860927155,
+      "top2": 0.6887417218543046
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.48344370860927155,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.3708609271523179,
+      "top2": 0.6357615894039735
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.41721854304635764,
+      "top2": 0.6622516556291391
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.4370860927152318,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.4370860927152318,
+      "top2": 0.6754966887417219
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.48344370860927155,
+      "top2": 0.6887417218543046
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 0.5,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.48344370860927155,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.40397350993377484,
+      "top2": 0.6490066225165563
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.4503311258278146,
+      "top2": 0.6688741721854304
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.46357615894039733,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.47019867549668876,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 0.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.7019867549668874
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 0.0,
+      "top1": 0.40397350993377484,
+      "top2": 0.6490066225165563
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 1.0,
+      "top1": 0.4503311258278146,
+      "top2": 0.6688741721854304
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 2.0,
+      "top1": 0.46357615894039733,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 3.0,
+      "top1": 0.47019867549668876,
+      "top2": 0.6821192052980133
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 4.0,
+      "top1": 0.5099337748344371,
+      "top2": 0.695364238410596
+    },
+    {
+      "routing.top_tables": 5,
+      "routing.value_weight": 1.0,
+      "routing.memory_weight": 1.0,
+      "routing.coverage_weight": 6.0,
+      "top1": 0.5033112582781457,
+      "top2": 0.7019867549668874
+    }
+  ],
+  "test": {
+    "n": 438,
+    "top1": 0.8242009132420092,
+    "top2": 0.9657534246575342,
+    "latency_ms": 14.343097594409297,
+    "by": {
+      "customers_and_orders": {
+        "acc": 0.8414634146341463,
+        "n": 82
+      },
+      "debit_card_specializing": {
+        "acc": 0.84375,
+        "n": 64
+      },
+      "difficulty:easy": {
+        "acc": 0.8168316831683168,
+        "n": 202
+      },
+      "difficulty:hard": {
+        "acc": 0.8343558282208589,
+        "n": 163
+      },
+      "difficulty:medium": {
+        "acc": 0.821917808219178,
+        "n": 73
+      },
+      "e_commerce": {
+        "acc": 0.7375,
+        "n": 80
+      },
+      "financial": {
+        "acc": 0.8301886792452831,
+        "n": 106
+      },
+      "real_estate_properties": {
+        "acc": 0.75,
+        "n": 4
+      },
+      "real_estate_rentals": {
+        "acc": 0.875,
+        "n": 72
+      },
+      "restaurant_bills": {
+        "acc": 0.8333333333333334,
+        "n": 30
+      }
+    },
+    "mean_conf_correct": 0.3241378752394621,
+    "mean_conf_wrong": 0.27220484894681196
+  },
+  "ablations": {
+    "bm25+dense only (no evidence terms)": {
+      "n": 438,
+      "top1": 0.7602739726027398,
+      "top2": 0.954337899543379,
+      "latency_ms": 0.36971794588057555,
+      "by": {
+        "customers_and_orders": {
+          "acc": 0.6951219512195121,
+          "n": 82
+        },
+        "debit_card_specializing": {
+          "acc": 0.875,
+          "n": 64
+        },
+        "difficulty:easy": {
+          "acc": 0.801980198019802,
+          "n": 202
+        },
+        "difficulty:hard": {
+          "acc": 0.6809815950920245,
+          "n": 163
+        },
+        "difficulty:medium": {
+          "acc": 0.821917808219178,
+          "n": 73
+        },
+        "e_commerce": {
+          "acc": 0.525,
+          "n": 80
+        },
+        "financial": {
+          "acc": 0.9056603773584906,
+          "n": 106
+        },
+        "real_estate_properties": {
+          "acc": 1.0,
+          "n": 4
+        },
+        "real_estate_rentals": {
+          "acc": 0.7361111111111112,
+          "n": 72
+        },
+        "restaurant_bills": {
+          "acc": 0.8333333333333334,
+          "n": 30
+        }
+      },
+      "mean_conf_correct": 0.20094433485329097,
+      "mean_conf_wrong": 0.19062136893980147
+    },
+    "without M3 value evidence": {
+      "n": 438,
+      "top1": 0.8059360730593608,
+      "top2": 0.9611872146118722,
+      "latency_ms": 0.3664985769024314,
+      "by": {
+        "customers_and_orders": {
+          "acc": 0.7317073170731707,
+          "n": 82
+        },
+        "debit_card_specializing": {
+          "acc": 0.859375,
+          "n": 64
+        },
+        "difficulty:easy": {
+          "acc": 0.801980198019802,
+          "n": 202
+        },
+        "difficulty:hard": {
+          "acc": 0.803680981595092,
+          "n": 163
+        },
+        "difficulty:medium": {
+          "acc": 0.821917808219178,
+          "n": 73
+        },
+        "e_commerce": {
+          "acc": 0.7375,
+          "n": 80
+        },
+        "financial": {
+          "acc": 0.8301886792452831,
+          "n": 106
+        },
+        "real_estate_properties": {
+          "acc": 1.0,
+          "n": 4
+        },
+        "real_estate_rentals": {
+          "acc": 0.8611111111111112,
+          "n": 72
+        },
+        "restaurant_bills": {
+          "acc": 0.8333333333333334,
+          "n": 30
+        }
+      },
+      "mean_conf_correct": 0.320987767079081,
+      "mean_conf_wrong": 0.27130476194053427
+    },
+    "without M1 memory evidence": {
+      "n": 438,
+      "top1": 0.8242009132420092,
+      "top2": 0.9657534246575342,
+      "latency_ms": 0.36040895201742107,
+      "by": {
+        "customers_and_orders": {
+          "acc": 0.8414634146341463,
+          "n": 82
+        },
+        "debit_card_specializing": {
+          "acc": 0.84375,
+          "n": 64
+        },
+        "difficulty:easy": {
+          "acc": 0.8168316831683168,
+          "n": 202
+        },
+        "difficulty:hard": {
+          "acc": 0.8343558282208589,
+          "n": 163
+        },
+        "difficulty:medium": {
+          "acc": 0.821917808219178,
+          "n": 73
+        },
+        "e_commerce": {
+          "acc": 0.7375,
+          "n": 80
+        },
+        "financial": {
+          "acc": 0.8301886792452831,
+          "n": 106
+        },
+        "real_estate_properties": {
+          "acc": 0.75,
+          "n": 4
+        },
+        "real_estate_rentals": {
+          "acc": 0.875,
+          "n": 72
+        },
+        "restaurant_bills": {
+          "acc": 0.8333333333333334,
+          "n": 30
+        }
+      },
+      "mean_conf_correct": 0.3241378752394621,
+      "mean_conf_wrong": 0.27220484894681196
+    },
+    "without schema-vocabulary coverage": {
+      "n": 438,
+      "top1": 0.7648401826484018,
+      "top2": 0.95662100456621,
+      "latency_ms": 0.339302881812192,
+      "by": {
+        "customers_and_orders": {
+          "acc": 0.8170731707317073,
+          "n": 82
+        },
+        "debit_card_specializing": {
+          "acc": 0.859375,
+          "n": 64
+        },
+        "difficulty:easy": {
+          "acc": 0.7920792079207921,
+          "n": 202
+        },
+        "difficulty:hard": {
+          "acc": 0.7177914110429447,
+          "n": 163
+        },
+        "difficulty:medium": {
+          "acc": 0.7945205479452054,
+          "n": 73
+        },
+        "e_commerce": {
+          "acc": 0.5625,
+          "n": 80
+        },
+        "financial": {
+          "acc": 0.8301886792452831,
+          "n": 106
+        },
+        "real_estate_properties": {
+          "acc": 0.75,
+          "n": 4
+        },
+        "real_estate_rentals": {
+          "acc": 0.7222222222222222,
+          "n": 72
+        },
+        "restaurant_bills": {
+          "acc": 0.8333333333333334,
+          "n": 30
+        }
+      },
+      "mean_conf_correct": 0.21369995685687607,
+      "mean_conf_wrong": 0.19656302353756028
+    }
+  }
+}

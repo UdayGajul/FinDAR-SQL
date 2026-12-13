@@ -1,0 +1,181 @@
+{
+  "system": "base3b_xc_auto",
+  "n_test": 438,
+  "n_fit": 151,
+  "fit_accuracy": 0.26490066225165565,
+  "auroc": {
+    "ours": {
+      "auc": 0.8521560360661212,
+      "ci95": [
+        0.815902105450521,
+        0.8833476477685556
+      ]
+    },
+    "exec_check": {
+      "auc": 0.6635707129737852,
+      "ci95": [
+        0.6321567233768248,
+        0.6945294743207457
+      ]
+    },
+    "exec_first_try": {
+      "auc": 0.6921752379362164,
+      "ci95": [
+        0.6582873538308118,
+        0.725396111112584
+      ]
+    },
+    "logprob_only": {
+      "auc": 0.7187656536984471,
+      "ci95": [
+        0.6710021899875642,
+        0.7641661718228292
+      ]
+    },
+    "round_trip_only": {
+      "auc": 0.6394953247620637,
+      "ci95": [
+        0.5879694180495643,
+        0.6914038347362357
+      ]
+    },
+    "router_only": {
+      "auc": 0.5497057104691936,
+      "ci95": [
+        0.4974511967988713,
+        0.6066916846357635
+      ]
+    },
+    "ours_without_round_trip": {
+      "auc": 0.8323906328268492,
+      "ci95": [
+        0.7949082928820206,
+        0.8675500132436325
+      ]
+    },
+    "ours_without_logprob": {
+      "auc": 0.8114981632993822,
+      "ci95": [
+        0.7709371000533249,
+        0.8479653659341159
+      ]
+    }
+  },
+  "tests": {
+    "ours_vs_exec_check": 0.0,
+    "ours_vs_exec_first_try": 0.0,
+    "ours_vs_logprob_only": 0.0,
+    "ours_vs_without_round_trip": 0.038
+  },
+  "selective": {
+    "threshold": 0.28798924270567305,
+    "accuracy_all": 0.4840182648401826,
+    "share_high": 0.5525114155251142,
+    "accuracy_high": 0.731404958677686,
+    "accuracy_check": 0.17857142857142858,
+    "wrong_flagged": 0.7123893805309734,
+    "right_flagged": 0.1650943396226415,
+    "exec_check_wrong_flagged": 0.33185840707964603,
+    "exec_check_accuracy_passed": 0.5828729281767956
+  },
+  "accuracy_by_coverage": {
+    "top_25": 0.8636363636363636,
+    "top_50": 0.7579908675799086,
+    "top_75": 0.625
+  },
+  "round_trip_similarity": {
+    "right": 0.8286744072189871,
+    "wrong": 0.789577673230551
+  },
+  "auroc_by_level": {
+    "easy": {
+      "n": 119,
+      "auc": 0.8663092917478883
+    },
+    "medium": {
+      "n": 163,
+      "auc": 0.8628614916286149
+    },
+    "hard": {
+      "n": 156,
+      "auc": 0.8011963406052076
+    }
+  },
+  "brier": 0.1754111711882713,
+  "ece": 0.12452755982209986,
+  "explain_latency_mean_s": 0.6453949771689498,
+  "coef": {
+    "first_ok": 1.009,
+    "repairs": -0.742,
+    "exec_ok": 0.255,
+    "empty": -0.568,
+    "level": -0.208,
+    "rt_sim": 0.768,
+    "lp_mean": 1.153,
+    "lp_min": 0.271,
+    "router_ratio": -0.593,
+    "fallback": 0.141
+  },
+  "examples": {
+    "high_and_right": [
+      {
+        "question": "Give the category description of the age category 'Over 60'.",
+        "sql": "SELECT age_category_description FROM ref_age_categories WHERE age_category_code = 'Over 60'",
+        "explanation": "It shows the description of age categories for individuals over 60.",
+        "confidence": 0.955,
+        "reasons": []
+      },
+      {
+        "question": "List the account IDs with monthly issuance of statements.",
+        "sql": "SELECT account_id FROM account WHERE frequency = 'POPLATEK MESICNE'",
+        "explanation": "It shows the account IDs of bank accounts that have a monthly statement issuance frequency.",
+        "confidence": 0.954,
+        "reasons": []
+      },
+      {
+        "question": "Return the ids of users who have performed two or more searches, as well as their search sequence.",
+        "sql": "SELECT user_id, search_seq\nFROM user_searches\nGROUP BY user_id\nHAVING COUNT(search_seq) >= 2",
+        "explanation": "It shows the user IDs of users who have made at least two search sequences.",
+        "confidence": 0.94,
+        "reasons": []
+      }
+    ],
+    "flagged_and_wrong": [
+      {
+        "question": "How often does account number 3 request an account statement to be released? What was the aim of debiting 3539 in total?",
+        "sql": "SELECT COUNT(order_id) AS frequency, SUM(amount) AS total_debit\nFROM order\nWHERE account_id = 3",
+        "explanation": "It shows the frequency of order IDs and the total debit amount for orders made by account 3.",
+        "confidence": 0.0,
+        "reasons": [
+          "the query could not be run",
+          "the system's own description of the answer does not closely match your question",
+          "the model was unsure while writing the query"
+        ]
+      },
+      {
+        "question": "Which year recorded the most gas use paid in EUR?",
+        "sql": "SELECT T1.year, SUM(T2.gas_use) AS total_gas_use\nFROM year AS T1\nJOIN gas_use AS T2 ON T1.year_id = T2.year_id\nGROUP BY T1.year\nORDER BY total_gas_use DESC\nLIMIT 1",
+        "explanation": "It shows the year with the highest total gas use, calculated by summing up the gas use for each year and ordering the results in descending order.",
+        "confidence": 0.0,
+        "reasons": [
+          "the query could not be run",
+          "the system's own description of the answer does not closely match your question",
+          "the model was unsure while writing the query"
+        ]
+      },
+      {
+        "question": "Provide the IDs and age of the client with high level credit card, which is eligible for loans.",
+        "sql": "SELECT customer_id, (strftime('%Y', 'now') - strftime('%Y', birth_date)) AS age\nFROM customer\nWHERE card_credit > 10000 AND level_of_membership = 3",
+        "explanation": "It shows the customer IDs and their ages for customers who have a credit card worth more than $10,000 and have a level of membership of 3.",
+        "confidence": 0.0,
+        "reasons": [
+          "the query could not be run",
+          "another database fits the question almost as well",
+          "the first database chosen gave no answer, so a second one was used",
+          "the system's own description of the answer does not closely match your question",
+          "the model was unsure while writing the query"
+        ]
+      }
+    ]
+  }
+}

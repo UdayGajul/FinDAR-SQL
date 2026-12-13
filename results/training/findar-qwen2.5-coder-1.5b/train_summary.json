@@ -1,0 +1,13 @@
+{
+ "train_seconds_this_session": 6113.617685556412,
+ "best_checkpoint": "/content/drive/MyDrive/FinDAR-SQL/runs/findar-qwen2.5-coder-1.5b/checkpoints/checkpoint-280",
+ "best_eval_loss": 0.06906236708164215,
+ "global_step": 348,
+ "train_examples": 2769,
+ "train_dropped_too_long": 0,
+ "dev_examples": 160,
+ "mean_tokens": 810.873600577826,
+ "max_tokens": 1770,
+ "variant": "retrieval",
+ "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct"
+}

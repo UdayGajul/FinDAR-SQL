@@ -1,0 +1,12 @@
+# Ollama model definition for the FinDAR-SQL fine-tuned model (optional alternative to llama-server).
+#   cd models/finetuned && ollama create findar-sql -f Modelfile
+# Then set in configs/config.yaml:  llm.local.base_url: http://127.0.0.1:11434/v1   llm.local.model: findar-sql
+FROM ./findar-qwen2.5-coder-1.5b-q4_k_m.gguf
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"
+PARAMETER temperature 0
+PARAMETER num_ctx 8192

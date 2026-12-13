@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+models/base/*.gguf
+models/finetuned/*.gguf
+models/embeddings/
+tools/llama-win/
+tools/llama-mac/
+results/smoke_train/
+.pytest_cache/
+*.egg-info/
+
+# --- added for the GitHub push (2026-12-04) ---
+# large, re-downloadable or third-party files
+models/embeddings/
+*.gguf
+.claude/
+data/raw/finance/finch/download/
+data/raw/benchmarks/
+*.safetensors
+*.bin
+
+
+# --- FINCH phase (2026-12-06) ---
+# re-creatable with ./run.sh finch-data (405 MB of SQLite; FINCH is CC BY-NC, so we do not redistribute it)
+data/finch/db/
+data/finch/raw/
+data/finch/finch_dataset.json
+data/finch/colab_bundle_finch.zip
+# cache of the automatic knowledge memory (rebuilt on demand)
+data/finch/auto_memory/
+.DS_Store
+
+# Office lock files
+~$*

@@ -1,0 +1,83 @@
+# FINCH data dictionary: table and column descriptions shown in the schema prompt.
+#
+# Source: the database documentation that BIRD ships with its databases
+# (dev_databases/<db>/database_description/*.csv), which for `financial` is the
+# PKDD'99 Czech bank ("Berka") documentation. This is schema documentation that a
+# bank's data dictionary would contain; it is NOT BIRD's per-question "evidence"
+# and was not derived from FINCH questions.
+# Spider databases have self-explanatory names and no description files.
+# Used by every system (baselines included), because it is part of the schema.
+
+financial:
+  tables:
+    account: bank accounts
+    card: credit cards issued to account dispositions
+    client: bank clients
+    disp: dispositions linking clients to accounts (who may operate an account)
+    district: demographic data of districts
+    loan: loans granted to accounts
+    order: permanent payment orders (standing orders) from accounts
+    trans: transactions on accounts
+  columns:
+    account.frequency: "frequency of statement issuance: POPLATEK MESICNE = monthly issuance, POPLATEK TYDNE = weekly issuance, POPLATEK PO OBRATU = issuance after transaction"
+    account.date: date the account was opened (YYYY-MM-DD)
+    card.type: "card type: junior, classic, gold"
+    card.issued: date the card was issued
+    client.gender: "F = female, M = male"
+    client.birth_date: date of birth
+    client.district_id: district where the client lives (branch location)
+    disp.type: "OWNER = account owner (only owners can be granted loans or order cards), DISPONENT = authorised user"
+    district.a2: district name
+    district.a3: region
+    district.a4: number of inhabitants
+    district.a5: "number of municipalities with < 499 inhabitants"
+    district.a6: number of municipalities with 500-1999 inhabitants
+    district.a7: number of municipalities with 2000-9999 inhabitants
+    district.a8: "number of municipalities with > 10000 inhabitants"
+    district.a9: number of cities
+    district.a10: ratio of urban inhabitants (percent)
+    district.a11: average salary
+    district.a12: unemployment rate 1995 (percent)
+    district.a13: unemployment rate 1996 (percent)
+    district.a14: number of entrepreneurs per 1000 inhabitants
+    district.a15: number of committed crimes 1995
+    district.a16: number of committed crimes 1996
+    loan.date: date the loan was granted
+    loan.amount: approved loan amount
+    loan.duration: loan duration in months
+    loan.payments: monthly payment
+    loan.status: "repayment status: A = contract finished, no problems; B = contract finished, loan not paid; C = running contract, OK so far; D = running contract, client in debt"
+    order.bank_to: bank of the recipient
+    order.account_to: account of the recipient
+    order.amount: debited amount
+    order.k_symbol: "characterization of the payment: POJISTNE = insurance payment, SIPO = household payment, LEASING = leasing, UVER = loan payment"
+    trans.date: date of the transaction
+    trans.type: "+/- transaction: PRIJEM = credit, VYDAJ = withdrawal (debit), VYBER = withdrawal in cash"
+    trans.operation: "mode of transaction: VYBER KARTOU = credit card withdrawal, VKLAD = credit in cash, PREVOD Z UCTU = collection from another bank, VYBER = withdrawal in cash, PREVOD NA UCET = remittance to another bank"
+    trans.amount: amount of money of the transaction
+    trans.balance: balance after the transaction
+    trans.k_symbol: "characterization of the transaction: POJISTNE = insurance payment, SLUZBY = payment for statement, UROK = interest credited, SANKC. UROK = sanction interest if negative balance, SIPO = household payment, DUCHOD = old-age pension, UVER = loan payment"
+    trans.bank: bank of the partner
+    trans.account: account of the partner
+
+debit_card_specializing:
+  tables:
+    customers: customers of the fuel-card issuer
+    gasstations: gas stations
+    products: products sold at gas stations
+    transactions_1k: card transactions at gas stations
+    yearmonth: monthly consumption per customer
+  columns:
+    customers.segment: "client segment: SME = small and medium enterprises, LAM = large accounts (multinational), KAM = key accounts"
+    customers.currency: "EUR = euro, CZK = Czech koruna"
+    gasstations.chainid: chain the station belongs to
+    gasstations.country: "CZE = Czech Republic, SVK = Slovakia"
+    gasstations.segment: chain segment
+    products.description: product description
+    transactions_1k.date: transaction date (YYYY-MM-DD)
+    transactions_1k.time: transaction time (HH:MM:SS)
+    transactions_1k.cardid: card used
+    transactions_1k.amount: number of product units bought
+    transactions_1k.price: "total price of the transaction (unit price = price / amount)"
+    yearmonth.date: "month as text YYYYMM (first 4 characters = year, last 2 = month)"
+    yearmonth.consumption: consumption (spend) of the customer in that month

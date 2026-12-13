@@ -1,0 +1,5 @@
+{
+  "gap_ratio": 0.95,
+  "max_tables": 3,
+  "threshold_tau": 0.6
+}

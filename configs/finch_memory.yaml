@@ -1,0 +1,126 @@
+# Finance Knowledge Memory (module M1) for FINCH databases -- version 1.0, 2026-12-04.
+#
+# Same format as finance_glossary.yaml plus `db`: an entry with `db` fires only on
+# that database; an entry without `db` fires on every FINCH database and must not
+# name tables. Written from the schema and the data dictionary
+# (configs/finch_dictionary.yaml) only -- the finance vocabulary a bank analyst maps
+# to these columns -- not from evaluation questions.
+version: "1.0"
+entries:
+  # ------------------------------------------------- generic (all FINCH DBs)
+  - id: percentage
+    patterns: ['\bpercent(age)?\b', '%', '\bratio\b', '\bproportion\b', '\bshare of\b']
+    rule: "a percentage is CAST(SUM(CASE WHEN <condition> THEN 1 ELSE 0 END) AS REAL) * 100 / COUNT(*); use REAL division, never integer division"
+  - id: year_filter
+    patterns: ['\bin (19|20)\d\d\b', '\b(19|20)\d\d\b']
+    rule: "filter a year on a DATE/TEXT date column with STRFTIME('%Y', col) = 'YYYY' (4-digit year)"
+  - id: average
+    patterns: ['\baverage\b', '\bmean\b']
+    rule: "use AVG(col); for an average per group use GROUP BY"
+
+  # ------------------------------------------------- financial (Czech bank)
+  - id: fin_statement_frequency
+    db: financial
+    patterns: ['\bweekly\b', '\bmonthly\b', '\bissuance\b', '\bstatement', 'after (a |each )?transaction']
+    tables: [account]
+    columns: [account.frequency]
+    rule: "statement frequency is account.frequency: 'POPLATEK MESICNE' = monthly, 'POPLATEK TYDNE' = weekly, 'POPLATEK PO OBRATU' = issuance after transaction"
+  - id: fin_region
+    db: financial
+    patterns: ['\bregion\b', '\bbohemia\b', '\bmoravia\b', '\bprague\b', '\bdistrict', '\bbranch(es)?\b']
+    tables: [district]
+    columns: [district.a2, district.a3]
+    rule: "district.a2 is the district name and district.a3 the region; clients and accounts reach it through district_id"
+  - id: fin_demography
+    db: financial
+    patterns: ['\bsalary\b', '\bunemploy', '\bcrime', '\binhabitant', '\bentrepreneur', '\bmunicipalit', '\burban\b', '\bpopulation\b']
+    tables: [district]
+    columns: [district.a4, district.a11, district.a12, district.a13, district.a15, district.a16]
+    rule: "district demographics: a4 inhabitants, a11 average salary, a12 / a13 unemployment rate 1995 / 1996, a14 entrepreneurs per 1000, a15 / a16 crimes 1995 / 1996"
+  - id: fin_gender
+    db: financial
+    patterns: ['\bfemale', '\bmale\b', '\bwom[ae]n\b', '\bmen\b', '\bgender\b', '\bman\b']
+    tables: [client]
+    columns: [client.gender]
+    rule: "client.gender is 'F' (female) or 'M' (male)"
+  - id: fin_age
+    db: financial
+    patterns: ['\bage\b', '\bborn\b', '\bbirth', '\boldest\b', '\byoungest\b']
+    tables: [client]
+    columns: [client.birth_date]
+    rule: "age comes from client.birth_date; the oldest client has the smallest birth_date"
+  - id: fin_owner
+    db: financial
+    patterns: ['\bowner', '\bdisponent', '\bdisposition', '\bauthori[sz]ed user', '\bholder']
+    tables: [disp]
+    columns: [disp.type]
+    rule: "who may operate an account is in disp: disp.type = 'OWNER' (account owner) or 'DISPONENT'; disp links client_id and account_id"
+  - id: fin_loan_status
+    db: financial
+    patterns: ['\brunning\b', '\bin debt\b', '\bnot paid\b', '\bfinished\b', '\bunpaid\b', '\bcontract', '\bdefault', '\bproblem']
+    tables: [loan]
+    columns: [loan.status]
+    rule: "loan.status: 'A' finished no problems, 'B' finished but not paid, 'C' running OK, 'D' running and client in debt"
+  - id: fin_loan
+    db: financial
+    patterns: ['\bloans?\b', '\bborrow', '\bmonthly payment', '\binstal?lment']
+    tables: [loan]
+    columns: [loan.amount, loan.duration, loan.payments]
+    rule: "loan.amount is the approved amount, loan.duration is in months, loan.payments is the monthly payment"
+  - id: fin_card
+    db: financial
+    patterns: ['\bcards?\b', '\bgold\b', '\bclassic\b', '\bjunior\b']
+    tables: [card, disp]
+    columns: [card.type]
+    rule: "card.type is 'junior', 'classic' or 'gold'; a card belongs to a disposition (card.disp_id -> disp.disp_id)"
+  - id: fin_trans_type
+    db: financial
+    patterns: ['\bcredit(ed)?\b', '\bwithdraw', '\bdebit', '\bcash\b', '\bremittance', '\bcollection\b', '\btransfer']
+    tables: [trans]
+    columns: [trans.type, trans.operation]
+    rule: "trans.type: 'PRIJEM' credit, 'VYDAJ' withdrawal; trans.operation: 'VYBER KARTOU' card withdrawal, 'VKLAD' credit in cash, 'PREVOD Z UCTU' collection from another bank, 'VYBER' withdrawal in cash, 'PREVOD NA UCET' remittance to another bank"
+  - id: fin_k_symbol
+    db: financial
+    patterns: ['\binsurance\b', '\bhousehold\b', '\bpension\b', '\binterest\b', '\bsanction', '\bleasing\b', '\bloan payment']
+    tables: [trans, order]
+    columns: [trans.k_symbol, order.k_symbol]
+    rule: "k_symbol (trans and order): 'POJISTNE' insurance, 'SIPO' household, 'DUCHOD' pension, 'UROK' interest credited, 'SANKC. UROK' sanction interest, 'UVER' loan payment, 'LEASING' leasing, 'SLUZBY' statement fee"
+  - id: fin_balance
+    db: financial
+    patterns: ['\bbalance\b']
+    tables: [trans]
+    columns: [trans.balance]
+    rule: "the account balance is trans.balance (balance after each transaction)"
+
+  # ------------------------------------------------- debit_card_specializing
+  - id: dc_segment
+    db: debit_card_specializing
+    patterns: ['\bSME\b', '\bLAM\b', '\bKAM\b', '\bsegment', '\bkey account', '\bsmall and medium']
+    tables: [customers]
+    columns: [customers.segment]
+    rule: "customers.segment: 'SME' small and medium enterprises, 'LAM' large accounts, 'KAM' key accounts"
+  - id: dc_currency
+    db: debit_card_specializing
+    patterns: ['\beuro?s?\b', '\bczk\b', '\bkoruna', '\bcurrency', '\bpay(s|ing)? in\b']
+    tables: [customers]
+    columns: [customers.currency]
+    rule: "customers.currency is 'EUR' or 'CZK'"
+  - id: dc_consumption
+    db: debit_card_specializing
+    patterns: ['\bconsum', '\bspen[dt]', '\bmonthly\b', '\bper month\b', '\bannual\b', '\byearly\b']
+    tables: [yearmonth]
+    columns: [yearmonth.consumption, yearmonth.date]
+    rule: "monthly consumption is yearmonth.consumption; yearmonth.date is text 'YYYYMM': year = SUBSTR(date, 1, 4), month = SUBSTR(date, 5, 2)"
+    overrides: [year_filter]   # the generic rule says STRFTIME, which never matches 'YYYYMM'
+  - id: dc_station
+    db: debit_card_specializing
+    patterns: ['\bgas ?stations?\b', '\bstations?\b', '\bchain', '\bczech\b', '\bslovak', '\bcountry\b']
+    tables: [gasstations]
+    columns: [gasstations.country, gasstations.chainid]
+    rule: "gasstations.country is 'CZE' (Czech Republic) or 'SVK' (Slovakia)"
+  - id: dc_price
+    db: debit_card_specializing
+    patterns: ['\bprice\b', '\bunit price\b', '\bper unit\b', '\bcost']
+    tables: [transactions_1k]
+    columns: [transactions_1k.price, transactions_1k.amount]
+    rule: "transactions_1k.price is the total price; the price per unit is price / amount"

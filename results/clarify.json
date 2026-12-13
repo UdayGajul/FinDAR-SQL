@@ -1,0 +1,160 @@
+{
+  "ask_budget": 0.2,
+  "ask_ratio": 0.985,
+  "tune_grid": [
+    {
+      "ratio": 0.8,
+      "ask_rate": 0.5496688741721855,
+      "acc_with_clarify": 0.6887417218543046,
+      "asked_were_misrouted": 0.5542168674698795,
+      "n_asked": 83
+    },
+    {
+      "ratio": 0.9,
+      "ask_rate": 0.4105960264900662,
+      "acc_with_clarify": 0.6556291390728477,
+      "asked_were_misrouted": 0.5967741935483871,
+      "n_asked": 62
+    },
+    {
+      "ratio": 0.95,
+      "ask_rate": 0.304635761589404,
+      "acc_with_clarify": 0.6357615894039735,
+      "asked_were_misrouted": 0.6739130434782609,
+      "n_asked": 46
+    },
+    {
+      "ratio": 0.97,
+      "ask_rate": 0.25165562913907286,
+      "acc_with_clarify": 0.6225165562913907,
+      "asked_were_misrouted": 0.7105263157894737,
+      "n_asked": 38
+    },
+    {
+      "ratio": 0.98,
+      "ask_rate": 0.2185430463576159,
+      "acc_with_clarify": 0.6225165562913907,
+      "asked_were_misrouted": 0.7878787878787878,
+      "n_asked": 33
+    },
+    {
+      "ratio": 0.985,
+      "ask_rate": 0.17880794701986755,
+      "acc_with_clarify": 0.609271523178808,
+      "asked_were_misrouted": 0.7777777777777778,
+      "n_asked": 27
+    },
+    {
+      "ratio": 0.99,
+      "ask_rate": 0.07947019867549669,
+      "acc_with_clarify": 0.5894039735099338,
+      "asked_were_misrouted": 0.8333333333333334,
+      "n_asked": 12
+    },
+    {
+      "ratio": 0.995,
+      "ask_rate": 0.026490066225165563,
+      "acc_with_clarify": 0.5761589403973509,
+      "asked_were_misrouted": 1.0,
+      "n_asked": 4
+    }
+  ],
+  "test_grid": [
+    {
+      "ratio": 0.8,
+      "ask_rate": 0.4315068493150685,
+      "acc_with_clarify": 0.9429223744292238,
+      "asked_were_misrouted": 0.3439153439153439,
+      "n_asked": 189
+    },
+    {
+      "ratio": 0.9,
+      "ask_rate": 0.3447488584474886,
+      "acc_with_clarify": 0.9337899543378996,
+      "asked_were_misrouted": 0.39072847682119205,
+      "n_asked": 151
+    },
+    {
+      "ratio": 0.95,
+      "ask_rate": 0.2785388127853881,
+      "acc_with_clarify": 0.9292237442922374,
+      "asked_were_misrouted": 0.4426229508196721,
+      "n_asked": 122
+    },
+    {
+      "ratio": 0.97,
+      "ask_rate": 0.2465753424657534,
+      "acc_with_clarify": 0.9223744292237442,
+      "asked_were_misrouted": 0.4537037037037037,
+      "n_asked": 108
+    },
+    {
+      "ratio": 0.98,
+      "ask_rate": 0.21689497716894976,
+      "acc_with_clarify": 0.908675799086758,
+      "asked_were_misrouted": 0.45263157894736844,
+      "n_asked": 95
+    },
+    {
+      "ratio": 0.985,
+      "ask_rate": 0.18949771689497716,
+      "acc_with_clarify": 0.9018264840182648,
+      "asked_were_misrouted": 0.46987951807228917,
+      "n_asked": 83
+    },
+    {
+      "ratio": 0.99,
+      "ask_rate": 0.16210045662100456,
+      "acc_with_clarify": 0.8926940639269406,
+      "asked_were_misrouted": 0.4647887323943662,
+      "n_asked": 71
+    },
+    {
+      "ratio": 0.995,
+      "ask_rate": 0.1141552511415525,
+      "acc_with_clarify": 0.8744292237442922,
+      "asked_were_misrouted": 0.5,
+      "n_asked": 50
+    }
+  ],
+  "test": {
+    "ratio": 0.985,
+    "ask_rate": 0.18949771689497716,
+    "acc_with_clarify": 0.9018264840182648,
+    "asked_were_misrouted": 0.46987951807228917,
+    "n_asked": 83,
+    "top1_without": 0.8242009132420092
+  },
+  "end_to_end": {
+    "ft_ours_auto": {
+      "ex_auto": 0.4703196347031963,
+      "ex_clarify": 0.5251141552511416,
+      "ci95": [
+        0.4771689497716895,
+        0.5708333333333331
+      ],
+      "ex_given": 0.5593607305936074,
+      "p_vs_auto": 1.1920928955078125e-07
+    },
+    "ours_base_auto": {
+      "ex_auto": 0.4452054794520548,
+      "ex_clarify": 0.502283105022831,
+      "ci95": [
+        0.454337899543379,
+        0.5502283105022832
+      ],
+      "ex_given": 0.5342465753424658,
+      "p_vs_auto": 5.960464477539063e-08
+    },
+    "finch_ours_auto": {
+      "ex_auto": 0.4474885844748858,
+      "ex_clarify": 0.5,
+      "ci95": [
+        0.45662100456621,
+        0.547945205479452
+      ],
+      "ex_given": 0.5273972602739726,
+      "p_vs_auto": 2.384185791015625e-07
+    }
+  }
+}

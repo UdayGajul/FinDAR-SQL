@@ -1,0 +1,77 @@
+# FinDAR-SQL single configuration file. Paths are relative to the project root.
+seed: 42
+database: data/finch/db/financial.sqlite   # default database (tests, single-database runs); the demo and *_auto systems route with M0
+schema_docs_max_values: 6          # sample values per categorical column shown in docs
+
+llm:
+  backend: local                   # local | hosted   (env FINDAR_BACKEND overrides)
+  local:
+    # OpenAI-compatible endpoint served by llama-server (llama.cpp) or Ollama.
+    base_url: http://127.0.0.1:8080/v1
+    model: findar-sql              # model name for Ollama; ignored by llama-server
+    gguf: models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf   # used when the app launches llama-server itself
+    base_gguf: models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf
+    llama_server: tools/llama-win/llama-server.exe   # macOS: `llama-server` from Homebrew (on PATH)
+    ctx_size: 8192
+    threads: 6
+    cache_ram_mib: 1024            # llama-server prompt-cache cap (its default of 8192 MiB is too much for a 16 GB laptop)
+  hosted:
+    # Any OpenAI-compatible hosted API. Key is read from .env (FINDAR_API_KEY), never hardcoded.
+    base_url: https://api.openai.com/v1
+    model: gpt-4o-mini
+    api_key_env: FINDAR_API_KEY
+  temperature: 0.0
+  max_tokens: 320
+  timeout_s: 300
+
+retrieval:
+  method: hybrid                   # hybrid | bm25 | dense | full | clustering | threshold
+  embedding_model: models/embeddings/bge-small-en-v1.5   # local copy of BAAI/bge-small-en-v1.5 (offline)
+  embedding_cache: models/embeddings
+  rrf_k: 60
+  max_tables: 6                    # upper bound for dynamic-k
+  min_tables: 2
+  gap_ratio: 0.55                  # dynamic-k: cut where score drops below gap_ratio * previous
+  fixed_k: 4                       # for fixed-k baselines
+  columns_per_table: 0             # 0 = keep all columns of a selected table
+  fk_closure: true
+  use_memory_expansion: true
+  auto_memory_weight: 0.5          # automatically built memory = soft evidence (like M3 value hints), never forces tables
+  auto_memory_force: false
+
+routing:                           # M0: pick the database from the question (weights: configs/tuned_routing.json)
+  databases: [financial, debit_card_specializing, customers_and_orders, e_commerce, real_estate_rentals, restaurant_bills, real_estate_properties]
+  top_tables: 2
+  value_weight: 0.5
+  memory_weight: 0.0
+  coverage_weight: 2.0
+  fallback_margin: 0.9             # also try the runner-up database if it scores >= 0.9 x the top one and the first answer fails
+
+memory:
+  enabled: true
+  glossary: archive_finbank/configs/finance_glossary.yaml   # FinBank only (archived)
+  finch_glossary: configs/finch_memory.yaml   # FINCH databases (entries scoped by `db`)
+  source: manual                   # manual (configs/finch_memory.yaml) | auto (built from the database, src/retrieval/auto_memory.py)
+  include_insurance: false         # unseen-sub-domain memory-adaptation experiment flips this
+  rule_overrides: true             # a rule may override a contradicting generic rule (entry key `overrides`); false = original runs
+
+explain:                           # gap G-i: plain-English explanation of the SQL + answer confidence
+  enabled: false                   # the demo and the *_xc systems switch it on (one extra LLM call per question)
+
+values:
+  enabled: true
+  min_score: 88                    # rapidfuzz partial-ratio threshold
+  max_hints: 4
+
+correction:
+  enabled: true
+  max_rounds: 2
+  check_empty_result: true
+
+execution:
+  max_rows: 200
+  timeout_ms: 8000
+
+evaluation:
+  bootstrap_samples: 2000
+  seeds: [13, 42, 2024]

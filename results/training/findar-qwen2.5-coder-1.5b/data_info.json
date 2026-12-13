@@ -1,0 +1,9 @@
+{
+ "train_examples": 2769,
+ "train_dropped_too_long": 0,
+ "dev_examples": 160,
+ "mean_tokens": 810.873600577826,
+ "max_tokens": 1770,
+ "variant": "retrieval",
+ "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct"
+}

@@ -1,0 +1,802 @@
+{
+  "base3b_ours__finch-dbs": {
+    "n": 64,
+    "ex": 0.328125,
+    "ex_ci95": [
+      0.21875,
+      0.453125
+    ],
+    "em": 0.0,
+    "valid": 0.921875,
+    "latency_mean_s": 3.41409375,
+    "latency_p50_s": 2.6020000000000003,
+    "latency_p90_s": 6.267800000000001,
+    "llm_calls_mean": 1.359375,
+    "prompt_tokens_mean": 519.46875,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.46511627906976744
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.0
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.328125
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.328125
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7291666666666667,
+    "table_perfect_recall": 0.84375,
+    "system": "base3b_ours",
+    "split": "finch-dbs",
+    "desc": "FinDAR-SQL pipeline with the untuned 3B model",
+    "model": "models/base/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 2645.9,
+    "machine": "Darwin arm64 arm"
+  },
+  "l14_selfcons__finch-dbs": {
+    "n": 64,
+    "ex": 0.375,
+    "ex_ci95": [
+      0.265625,
+      0.484375
+    ],
+    "em": 0.0,
+    "valid": 0.890625,
+    "latency_mean_s": 5.501078124999999,
+    "latency_p50_s": 4.9350000000000005,
+    "latency_p90_s": 9.3847,
+    "llm_calls_mean": 5.0,
+    "prompt_tokens_mean": 1777.109375,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.4418604651162791
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.23529411764705882
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.375
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.375
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7291666666666667,
+    "table_perfect_recall": 0.84375,
+    "system": "l14_selfcons",
+    "split": "finch-dbs",
+    "desc": "GradeSQL [L14] baseline family: execution-consistency majority vote (N=5) on our context",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": false,
+      "retrieval.method": "hybrid",
+      "selection.enabled": true,
+      "selection.n": 5
+    },
+    "server_peak_rss_mb": 1706.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "ours_base__finch-dbs": {
+    "n": 64,
+    "ex": 0.328125,
+    "ex_ci95": [
+      0.21875,
+      0.4375
+    ],
+    "em": 0.0,
+    "valid": 0.75,
+    "latency_mean_s": 2.2612500000000004,
+    "latency_p50_s": 1.678,
+    "latency_p90_s": 4.119800000000001,
+    "llm_calls_mean": 1.78125,
+    "prompt_tokens_mean": 722.484375,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.37209302325581395
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.23529411764705882
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.328125
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.328125
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7291666666666667,
+    "table_perfect_recall": 0.84375,
+    "system": "ours_base",
+    "split": "finch-dbs",
+    "desc": "FinDAR-SQL pipeline with the UNTUNED 1.5B model",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1675.4,
+    "machine": "Darwin arm64 arm"
+  },
+  "ours_base_auto__finch-dbs": {
+    "n": 64,
+    "ex": 0.296875,
+    "ex_ci95": [
+      0.1875,
+      0.40625
+    ],
+    "em": 0.0,
+    "valid": 0.640625,
+    "latency_mean_s": 2.9213593749999998,
+    "latency_p50_s": 1.6435,
+    "latency_p90_s": 7.2523000000000035,
+    "llm_calls_mean": 1.90625,
+    "prompt_tokens_mean": 825.3125,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.32558139534883723
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.23529411764705882
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.296875
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.296875
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.8307291666666667,
+    "table_precision": 0.6653645833333333,
+    "table_perfect_recall": 0.734375,
+    "system": "ours_base_auto",
+    "split": "finch-dbs",
+    "desc": "pipeline with untuned 1.5B + M0 database routing",
+    "model": "models/base/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1678.4,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours__finch-dbs": {
+    "n": 64,
+    "ex": 0.1875,
+    "ex_ci95": [
+      0.09375,
+      0.28125
+    ],
+    "em": 0.0,
+    "valid": 0.703125,
+    "latency_mean_s": 2.0393437500000005,
+    "latency_p50_s": 2.082,
+    "latency_p90_s": 3.0886,
+    "llm_calls_mean": 2.078125,
+    "prompt_tokens_mean": 845.28125,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.2558139534883721
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.0
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.058823529411764705
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.1875
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.1875
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7291666666666667,
+    "table_perfect_recall": 0.84375,
+    "system": "ft_ours",
+    "split": "finch-dbs",
+    "desc": "FinDAR-SQL (full system): retrieval-aware fine-tuned 1.5B",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1563.3,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_full__finch-dbs": {
+    "n": 64,
+    "ex": 0.21875,
+    "ex_ci95": [
+      0.125,
+      0.328125
+    ],
+    "em": 0.0,
+    "valid": 0.828125,
+    "latency_mean_s": 2.0012968749999995,
+    "latency_p50_s": 1.823,
+    "latency_p90_s": 3.1393,
+    "llm_calls_mean": 1.859375,
+    "prompt_tokens_mean": 1102.03125,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.27906976744186046
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.0
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.11764705882352941
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.21875
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.21875
+      }
+    },
+    "by_tag": {},
+    "table_recall": 1.0,
+    "table_precision": 0.38437499999999997,
+    "table_perfect_recall": 1.0,
+    "system": "ft_ours_full",
+    "split": "finch-dbs",
+    "desc": "fine-tuned + modules, w/o retrieval",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "full"
+    },
+    "server_peak_rss_mb": 1442.6,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_novals__finch-dbs": {
+    "n": 64,
+    "ex": 0.1875,
+    "ex_ci95": [
+      0.09375,
+      0.28125
+    ],
+    "em": 0.0,
+    "valid": 0.703125,
+    "latency_mean_s": 2.036015625,
+    "latency_p50_s": 2.0675,
+    "latency_p90_s": 3.1598,
+    "llm_calls_mean": 2.078125,
+    "prompt_tokens_mean": 836.015625,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.2558139534883721
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.0
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.058823529411764705
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.1875
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.1875
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7239583333333333,
+    "table_perfect_recall": 0.84375,
+    "system": "ft_ours_novals",
+    "split": "finch-dbs",
+    "desc": "fine-tuned, w/o value alignment",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": false,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1615.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_nocorr__finch-dbs": {
+    "n": 64,
+    "ex": 0.171875,
+    "ex_ci95": [
+      0.078125,
+      0.265625
+    ],
+    "em": 0.0,
+    "valid": 0.609375,
+    "latency_mean_s": 0.780359375,
+    "latency_p50_s": 0.7335,
+    "latency_p90_s": 1.1978,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 355.421875,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.2558139534883721
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.0
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.0
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.171875
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.171875
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7291666666666667,
+    "table_perfect_recall": 0.84375,
+    "system": "ft_ours_nocorr",
+    "split": "finch-dbs",
+    "desc": "fine-tuned, w/o self-correction",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": false,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1739.9,
+    "machine": "Darwin arm64 arm"
+  },
+  "ft_ours_auto__finch-dbs": {
+    "n": 64,
+    "ex": 0.1875,
+    "ex_ci95": [
+      0.09375,
+      0.28125
+    ],
+    "em": 0.0,
+    "valid": 0.609375,
+    "latency_mean_s": 2.330140625,
+    "latency_p50_s": 1.906,
+    "latency_p90_s": 4.8283000000000005,
+    "llm_calls_mean": 2.171875,
+    "prompt_tokens_mean": 959.53125,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.2558139534883721
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.0
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.058823529411764705
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.1875
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.1875
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.8151041666666667,
+    "table_precision": 0.6497395833333333,
+    "table_perfect_recall": 0.71875,
+    "system": "ft_ours_auto",
+    "split": "finch-dbs",
+    "desc": "full system + M0 database routing (database not given)",
+    "model": "models/finetuned/findar-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1968.4,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours__finch-dbs": {
+    "n": 64,
+    "ex": 0.265625,
+    "ex_ci95": [
+      0.15625,
+      0.375
+    ],
+    "em": 0.0,
+    "valid": 0.765625,
+    "latency_mean_s": 2.06628125,
+    "latency_p50_s": 1.4260000000000002,
+    "latency_p90_s": 3.4794000000000005,
+    "llm_calls_mean": 1.796875,
+    "prompt_tokens_mean": 731.015625,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.3023255813953488
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.17647058823529413
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.265625
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.265625
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7291666666666667,
+    "table_perfect_recall": 0.84375,
+    "system": "finch_ours",
+    "split": "finch-dbs",
+    "desc": "FinDAR-SQL (full system): retrieval-aware fine-tuned on FINCH train DBs",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1717.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_full__finch-dbs": {
+    "n": 64,
+    "ex": 0.15625,
+    "ex_ci95": [
+      0.078125,
+      0.25
+    ],
+    "em": 0.0,
+    "valid": 0.75,
+    "latency_mean_s": 2.04575,
+    "latency_p50_s": 1.7765,
+    "latency_p90_s": 4.123300000000001,
+    "llm_calls_mean": 1.90625,
+    "prompt_tokens_mean": 1159.59375,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.16279069767441862
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.0
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.17647058823529413
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.15625
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.15625
+      }
+    },
+    "by_tag": {},
+    "table_recall": 1.0,
+    "table_precision": 0.38437499999999997,
+    "table_perfect_recall": 1.0,
+    "system": "finch_ours_full",
+    "split": "finch-dbs",
+    "desc": "FINCH-tuned + modules, w/o retrieval",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "full"
+    },
+    "server_peak_rss_mb": 1776.1,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_novals__finch-dbs": {
+    "n": 64,
+    "ex": 0.25,
+    "ex_ci95": [
+      0.15625,
+      0.359375
+    ],
+    "em": 0.0,
+    "valid": 0.765625,
+    "latency_mean_s": 1.808328125,
+    "latency_p50_s": 1.4089999999999998,
+    "latency_p90_s": 3.3977999999999997,
+    "llm_calls_mean": 1.828125,
+    "prompt_tokens_mean": 750.15625,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.3023255813953488
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.11764705882352941
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.25
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.25
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7239583333333333,
+    "table_perfect_recall": 0.84375,
+    "system": "finch_ours_novals",
+    "split": "finch-dbs",
+    "desc": "FINCH-tuned, w/o value alignment",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": false,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1818.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_nocorr__finch-dbs": {
+    "n": 64,
+    "ex": 0.25,
+    "ex_ci95": [
+      0.140625,
+      0.359375
+    ],
+    "em": 0.0,
+    "valid": 0.671875,
+    "latency_mean_s": 1.05690625,
+    "latency_p50_s": 0.8414999999999999,
+    "latency_p90_s": 1.7117000000000002,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 355.421875,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.3023255813953488
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.0
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.17647058823529413
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.25
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.25
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.9401041666666667,
+    "table_precision": 0.7291666666666667,
+    "table_perfect_recall": 0.84375,
+    "system": "finch_ours_nocorr",
+    "split": "finch-dbs",
+    "desc": "FINCH-tuned, w/o self-correction",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": false,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1818.0,
+    "machine": "Darwin arm64 arm"
+  },
+  "finch_ours_auto__finch-dbs": {
+    "n": 64,
+    "ex": 0.265625,
+    "ex_ci95": [
+      0.15625,
+      0.375
+    ],
+    "em": 0.0,
+    "valid": 0.671875,
+    "latency_mean_s": 2.8152656250000003,
+    "latency_p50_s": 1.5499999999999998,
+    "latency_p90_s": 6.554500000000001,
+    "llm_calls_mean": 1.890625,
+    "prompt_tokens_mean": 827.9375,
+    "by_difficulty": {
+      "easy": {
+        "n": 43,
+        "ex": 0.3023255813953488
+      },
+      "hard": {
+        "n": 4,
+        "ex": 0.25
+      },
+      "medium": {
+        "n": 17,
+        "ex": 0.17647058823529413
+      }
+    },
+    "by_domain": {
+      "debit_card_specializing": {
+        "n": 64,
+        "ex": 0.265625
+      }
+    },
+    "by_source": {
+      "bird": {
+        "n": 64,
+        "ex": 0.265625
+      }
+    },
+    "by_tag": {},
+    "table_recall": 0.8307291666666667,
+    "table_precision": 0.6653645833333333,
+    "table_perfect_recall": 0.734375,
+    "system": "finch_ours_auto",
+    "split": "finch-dbs",
+    "desc": "FINCH-tuned full system + M0 database routing",
+    "model": "models/finetuned/findar-finch-qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "overrides": {
+      "memory.enabled": true,
+      "values.enabled": true,
+      "correction.enabled": true,
+      "retrieval.method": "hybrid"
+    },
+    "server_peak_rss_mb": 1881.3,
+    "machine": "Darwin arm64 arm"
+  }
+}
